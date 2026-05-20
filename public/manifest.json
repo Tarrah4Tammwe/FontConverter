@@ -1,0 +1,16 @@
+{
+  "name": "Subtitle Converter",
+  "short_name": "Subtitle Converter",
+  "description": "Free online subtitle format converter - SRT, VTT, ASS",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    }
+  ]
+}
